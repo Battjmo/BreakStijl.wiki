@@ -28,7 +28,7 @@ It will also feature modals descriving the game itself, as well as the artist an
 - HTML5 Canvas for rendering.
 - Webpack to tie it all together.
 
-####Script Files:
+#### Script Files:
 
 - board.js: Will contain logic for setting up the randomly generate board.
 - sounds.js: Will hold the sound effects.
