@@ -30,6 +30,8 @@ It will also feature modals descriving the game itself, as well as the artist an
 Script Files:
 
 - board.js: Will contain logic for setting up the randomly generate board.
+- sounds.js: Will hold the sound effects.
+- shapes.js: Will store the shapes used for the procedural generation.
 - breakout.js: Will contain logic for the asteroids game itself.
 
 
