@@ -23,11 +23,12 @@ It will also feature modals descriving the game itself, as well as the artist an
 ![Wireframe](https://github.com/Battjmo/BreakStijl/blob/master/breakstyle-wireframe.svg)
 
 ## Architecture and Technologies
+
 - Vanilla JS for game and level generation logic.
 - HTML5 Canvas for rendering.
 - Webpack to tie it all together.
 
-Script Files:
+####Script Files:
 
 - board.js: Will contain logic for setting up the randomly generate board.
 - sounds.js: Will hold the sound effects.
