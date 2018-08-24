@@ -3,6 +3,8 @@
 
 ## Overview
 
+[Play Now!](https://battjmo.github.io/BreakStijl/)
+
 BreakStijl is a new take on the unassailable arcade classic Breakout. Instead of a uniform field of rectangular blocks, the player is tasked with breaking down a field of procedurally generated blocks in the style of Theo van Doesburg, founder of the De Stijl art movement most famously championed by Piet Mondrian.
 
 The mechanics of the game will be mostly classic, as attempts to improve upon this incredibly fun base game from a mechanics standpoint in the last 30 years have met with near-uniform failure.
@@ -11,16 +13,16 @@ The mechanics of the game will be mostly classic, as attempts to improve upon th
 
 The player will be able to:
 
-- [ ] Generate a near-infinite number of van-Doesburg-inpsired playing field
+- [ ] Generate a near-infinite number of van Doesburg-inpsired playing fields.
 - [ ] Be greeted by fun sound effect when they collide with the blocks composing said field.
 - [ ] Start, pause, and restart the game.
 - [ ] Play some dang breakout.
 
-It will also feature modals descriving the game itself, as well as the artist and movement that inspired it.
+It will also feature modals describing the game itself, as well as the artist and movement that inspired it.
 
 ## Wireframe
 
-![Wireframe](https://github.com/Battjmo/BreakStijl/blob/master/breakstyle-wireframe.svg)
+![Wireframe](https://github.com/Battjmo/BreakStijl/blob/master/images/breakstyle-wireframe.svg)
 
 ## Architecture and Technologies
 
@@ -40,7 +42,7 @@ It will also feature modals descriving the game itself, as well as the artist an
 
 ### Over the Weekend:
 
-- [ ] Got the basic asteroids game working, which is already fun to the point of distraction and very colorful.
+- [ ] Got the basic breakout game working, which is already fun to the point of distraction and very colorful.
 
 - [ ] Began research into procedurally generating de Stijl shape layouts.
 
